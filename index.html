@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexaStudio — Home</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">NexaStudio</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Welcome to the Future of Design</div>
+      <h1 class="hero-title">
+        We Craft Digital<br><span class="highlight">Experiences</span><br>That Inspire
+      </h1>
+      <p class="hero-sub">Award-winning creative agency specializing in brand identity, web design, and digital strategy that transforms businesses.</p>
+      <div class="hero-btns">
+        <a href="services.html" class="btn-primary">Explore Services ↗</a>
+        <a href="portfolio.html" class="btn-secondary">View Our Work →</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stats-grid container">
+      <div class="stat-item">
+        <span class="stat-number">250+</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">12+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">98%</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">40+</span>
+        <span class="stat-label">Team Members</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES PREVIEW -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title reveal">Our Core <span>Services</span></h2>
+        <p class="section-desc">We blend creativity with technology to deliver solutions that make your brand unforgettable.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" style="animation-delay:0.1s">
+          <div class="service-icon">🎨</div>
+          <h3>Brand Identity</h3>
+          <p>From logo design to complete brand systems, we build visual identities that communicate your values and captivate your audience.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card reveal" style="animation-delay:0.2s">
+          <div class="service-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>High-performance, responsive websites built with modern technologies that convert visitors into loyal customers.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card reveal" style="animation-delay:0.3s">
+          <div class="service-icon">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile applications with intuitive UX that users love to use every single day.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card reveal" style="animation-delay:0.1s">
+          <div class="service-icon">📈</div>
+          <h3>Digital Marketing</h3>
+          <p>Data-driven marketing strategies that boost your online presence, drive traffic and maximize your ROI.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card reveal" style="animation-delay:0.2s">
+          <div class="service-icon">🎬</div>
+          <h3>Motion Design</h3>
+          <p>Stunning animations and video production that bring your brand story to life with energy and purpose.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card reveal" style="animation-delay:0.3s">
+          <div class="service-icon">☁️</div>
+          <h3>Cloud Solutions</h3>
+          <p>Scalable cloud infrastructure and DevOps solutions that keep your business running fast and securely.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Love</span>
+        <h2 class="section-title reveal">What Our <span>Clients Say</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" style="animation-delay:0.1s">
+          <div class="stars">★★★★★</div>
+          <p>"NexaStudio completely transformed our brand. The team's creativity and professionalism is unmatched. Our sales went up by 40% after the rebrand!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div class="author-info"><h4>Priya Sharma</h4><span>CEO, TechVentures</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="animation-delay:0.2s">
+          <div class="stars">★★★★★</div>
+          <p>"Working with NexaStudio was an absolute pleasure. They delivered beyond expectations — on time and within budget. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👨</div>
+            <div class="author-info"><h4>Rahul Mehra</h4><span>Founder, StartupHub</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="animation-delay:0.3s">
+          <div class="stars">★★★★★</div>
+          <p>"The web design they created for us has received countless compliments. Traffic doubled in three months. Amazing team, amazing results."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div class="author-info"><h4>Anjali Gupta</h4><span>Marketing Director</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <h2>Ready to Build Something Amazing?</h2>
+    <p>Let's collaborate to create digital experiences that your audience will never forget.</p>
+    <a href="contact.html" class="btn-dark">Start a Project Today</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">NexaStudio</div>
+        <p>We are a full-service creative agency turning bold ideas into digital realities. Based in Mumbai, working globally.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">ig</a>
+          <a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Careers</a></li>
+          <li><a href="contact.html">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Brand Identity</a></li>
+          <li><a href="services.html">Web Design</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Marketing</a></li>
+          <li><a href="services.html">Motion Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="color:var(--muted);font-size:0.85rem;margin-bottom:1rem;">Get design tips & news straight to your inbox.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" />
+          <button>→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NexaStudio. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

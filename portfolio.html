@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexaStudio — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">NexaStudio</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="orb orb-1"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Portfolio</span></div>
+      <h1>Our <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Portfolio</span></h1>
+      <p>Selected works that showcase our craft, creativity, and commitment to excellence.</p>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stats-grid container">
+      <div class="stat-item"><span class="stat-number">250+</span><span class="stat-label">Projects</span></div>
+      <div class="stat-item"><span class="stat-number">18</span><span class="stat-label">Awards Won</span></div>
+      <div class="stat-item"><span class="stat-number">30+</span><span class="stat-label">Industries</span></div>
+      <div class="stat-item"><span class="stat-number">15</span><span class="stat-label">Countries</span></div>
+    </div>
+  </div>
+
+  <!-- WORKS GRID -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Selected Works</span>
+        <h2 class="section-title reveal">Projects We're <span>Proud Of</span></h2>
+      </div>
+      <div class="works-grid">
+        <div class="work-card reveal" style="animation-delay:0.1s">
+          <div class="work-thumb">🏦</div>
+          <div class="work-info">
+            <div class="work-tag">Brand Identity + Web</div>
+            <h3>Apex Finance Rebrand</h3>
+            <p>Complete brand overhaul for a leading fintech company, resulting in 60% increase in brand recognition.</p>
+          </div>
+        </div>
+        <div class="work-card reveal" style="animation-delay:0.2s">
+          <div class="work-thumb" style="background:linear-gradient(135deg,#667eea,#764ba2)">🛍️</div>
+          <div class="work-info">
+            <div class="work-tag">E-Commerce + Mobile</div>
+            <h3>StyleHouse Fashion App</h3>
+            <p>iOS & Android shopping experience with AR try-on feature, achieving 4.9★ App Store rating.</p>
+          </div>
+        </div>
+        <div class="work-card reveal" style="animation-delay:0.3s">
+          <div class="work-thumb" style="background:linear-gradient(135deg,#11998e,#38ef7d)">🏥</div>
+          <div class="work-info">
+            <div class="work-tag">Web Platform</div>
+            <h3>MediConnect Health Portal</h3>
+            <p>Patient management platform serving 50,000+ users with real-time appointment booking and telehealth.</p>
+          </div>
+        </div>
+        <div class="work-card reveal" style="animation-delay:0.1s">
+          <div class="work-thumb" style="background:linear-gradient(135deg,#f7971e,#ffd200)">🍕</div>
+          <div class="work-info">
+            <div class="work-tag">Brand + Marketing</div>
+            <h3>Zesti Food Delivery Brand</h3>
+            <p>Bold brand identity and marketing campaign for a food startup that grew to 100K+ app downloads.</p>
+          </div>
+        </div>
+        <div class="work-card reveal" style="animation-delay:0.2s">
+          <div class="work-thumb" style="background:linear-gradient(135deg,#fc5c7d,#6a3093)">🎓</div>
+          <div class="work-info">
+            <div class="work-tag">Web + UI/UX</div>
+            <h3>EduSpark Learning Platform</h3>
+            <p>Gamified e-learning platform redesign that improved course completion rates by 85%.</p>
+          </div>
+        </div>
+        <div class="work-card reveal" style="animation-delay:0.3s">
+          <div class="work-thumb" style="background:linear-gradient(135deg,#2c3e50,#3498db)">🏢</div>
+          <div class="work-info">
+            <div class="work-tag">Corporate + Digital</div>
+            <h3>BuildRight Construction Web</h3>
+            <p>Premium corporate website with 3D visualizations and project showcase that doubled inbound leads.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section style="background:rgba(255,255,255,0.02);border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title reveal">What Clients <span>Say About Us</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" style="animation-delay:0.1s">
+          <div class="stars">★★★★★</div>
+          <p>"The brand identity NexaStudio created for us is beyond what we imagined. It perfectly captures our spirit and our customers love it."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👨‍💼</div>
+            <div class="author-info"><h4>Sameer Khan</h4><span>CEO, Apex Finance</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="animation-delay:0.2s">
+          <div class="stars">★★★★★</div>
+          <p>"Our app is used by 100K+ people and they constantly compliment the design. NexaStudio made something we're incredibly proud of."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩‍💼</div>
+            <div class="author-info"><h4>Riya Desai</h4><span>Founder, StyleHouse</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="animation-delay:0.3s">
+          <div class="stars">★★★★★</div>
+          <p>"Leads doubled within 3 months of launching the new website. Best investment we've made for our business — period."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👨‍🔧</div>
+            <div class="author-info"><h4>Dev Sharma</h4><span>Director, BuildRight</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <h2>Your Project Could Be Next</h2>
+    <p>Let's create something extraordinary together. Tell us about your vision.</p>
+    <a href="contact.html" class="btn-dark">Start Your Project</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">NexaStudio</div>
+        <p>Full-service creative agency turning bold ideas into digital realities.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">𝕏</a>
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">ig</a>
+          <a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Brand Identity</a></li>
+          <li><a href="services.html">Web Design</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Marketing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="color:var(--muted);font-size:0.85rem;margin-bottom:1rem;">Stay updated with our latest work.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" />
+          <button>→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NexaStudio. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() { document.getElementById('navLinks').classList.toggle('open'); }
+    const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
